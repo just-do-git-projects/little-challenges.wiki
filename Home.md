@@ -1,0 +1,1 @@
+This project is there to try out new features of Java (15) on the small challenge programming tasks from edabit.
